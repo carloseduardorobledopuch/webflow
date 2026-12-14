@@ -1779,10 +1779,9 @@ document.addEventListener('DOMContentLoaded', () => {
       success.classList.add('show');
       loader.setAttribute('aria-busy', 'false');
 
-      window.setTimeout(() => {
-        window.location.href = 'https://webflow.com/dashboard';
-      }, 950);
-    }, 2400);
+     setTimeout(() => {
+    parent.location.href = "https://webflow.com/dashboard";
+}, 950);
   });
 
   // Brand and Cancel are buttons now, so hovering shows no URL in the status bar.
